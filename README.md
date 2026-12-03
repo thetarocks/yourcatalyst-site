@@ -2,7 +2,7 @@
 
 Static Home, Projects and About pages for [yourcatalyst.in](https://yourcatalyst.in/).
 
-Built with HTML, CSS, JavaScript ES modules and SVG. Served by GitHub Pages; no WordPress runtime, application server, cookies or build dependencies. Three live previews run locally in the browser.
+Built with HTML, CSS, JavaScript ES modules and SVG. Served by GitHub Pages; no WordPress runtime, application server or build dependencies. A theme preference cookie keeps the appearance consistent on the lab subdomain. Three live previews run locally in the browser.
 
 ## Run locally
 
